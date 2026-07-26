@@ -6,7 +6,8 @@ Esta aplicación permite comprar electrodomésticos para el hogar de forma ágil
 
 🚀 Demo (Enlace)
 
-La aplicación está desplegada en la nube PaaS Vercel: URL del proyecto:
+La aplicación está desplegada en la nube PaaS Vercel:
+
 URL del proyecto: [Demo](https://tienda-electrodomesticos.vercel.app/)
 
 🛠️ Tecnologías y Herramientas. 
@@ -17,13 +18,14 @@ Despliegue: Vercel
 
 ⚙️ Instalación y Configuración
 Instrucciones paso a paso para levantar el proyecto en un entorno local:
+
 Clonar el repositorio:
 ```bash 
 git clone https://github.com/Dlazaroh/Tienda-electrodomesticos.git
 ```
 Entrar al directorio:
 ```bash
-cd tu-proyecto
+cd Tienda-electrodomesticos
 ```
 Instalar dependencias:
 ```bash
@@ -36,6 +38,7 @@ npm run dev
 ```
 
 💻 Uso 
+
 Para interactuar con la aplicación se realiza a travez de la barra de navegación.
 
 Las secciones disponibles son Estufas, Lavadoras, Refrigeradores al momento de hacer click de forma reactiva mostrar los productos de manera ágil.
@@ -46,6 +49,7 @@ Para revisar la lista de compras solo basta con hacer click en el icono de carri
 
 
 📄 Licencia
+
 Este proyecto está bajo la Licencia MIT.
 
 Creado con 💻 por Dlazaroh
